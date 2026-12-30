@@ -1,4 +1,4 @@
-CORE
+CORE no-new-smt thorough-z3-smt-backend
 main.c
 
 ^EXIT=0$
@@ -6,3 +6,7 @@ main.c
 ^VERIFICATION SUCCESSFUL$
 --
 ^warning: ignoring
+--
+The new SMT back end runs out of memory on this test. Z3 takes 40 seconds to
+several minutes, depending on the host, which is why test_smt.desc, which
+covers float_bvt (the bit-vector encoding of the SMT back ends), is THOROUGH.
